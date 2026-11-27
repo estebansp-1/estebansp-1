@@ -26,7 +26,6 @@
 </p>
 
 - 🎨 Me gusta que una página no solo funcione, sino que **se vea y se sienta bien**
-- 💼 Estuve en **Colgate-Palmolive (FP&R)** apoyando la transformación digital: reportes SAP automatizados y dashboards en DOMO
 - 🎓 Ingeniería de Sistemas en la **Universidad ECCI** (7.º semestre)
 - 🌱 Aprendiendo más de animaciones con **Framer Motion** y del mundo **mobile**
 - 💬 Hablame de diseño web, interfaces o proyectos para construir juntos
